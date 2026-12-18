@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2024) (preloaded format=xelatex 2025.2.27)  1 DEC 2026 10:33
+This is XeTeX, Version 3.141592653-2.6-0.999996 (TeX Live 2024) (preloaded format=xelatex 2025.2.27)  18 DEC 2026 14:21
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -424,14 +424,14 @@ LaTeX Font Info:    ... okay on input line 26.
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
 * h-part:(L,W,R)=(54.2025pt, 505.89pt, 54.2025pt)
-* v-part:(T,H,B)=(43.36243pt, 708.24513pt, 43.36243pt)
+* v-part:(T,H,B)=(39.74872pt, 715.47255pt, 39.74872pt)
 * \paperwidth=614.295pt
 * \paperheight=794.96999pt
 * \textwidth=505.89pt
-* \textheight=708.24513pt
+* \textheight=715.47255pt
 * \oddsidemargin=-18.06749pt
 * \evensidemargin=-18.06749pt
-* \topmargin=-65.90756pt
+* \topmargin=-69.52127pt
 * \headheight=12.0pt
 * \headsep=25.0pt
 * \topskip=10.0pt
@@ -546,19 +546,10 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 (/usr/local/texlive/2024/texmf-dist/tex/latex/microtype/mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
-)
-Underfull \hbox (badness 10000) in paragraph at lines 51--53
+) [1
 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 102--105
-
- []
-
-[1
-
-] (./Fuyang_CV.aux)
+]
+(./Fuyang_CV.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2022/08/05>
@@ -567,12 +558,12 @@ Package rerunfilecheck Info: File `Fuyang_CV.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 14980 strings out of 474773
- 315879 string characters out of 5757724
- 1940839 words of memory out of 5000000
- 36968 multiletter control sequences out of 15000+600000
+ 14977 strings out of 474773
+ 315818 string characters out of 5757724
+ 1942839 words of memory out of 5000000
+ 36965 multiletter control sequences out of 15000+600000
  560962 words of font info for 64 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 79i,5n,93p,1006b,456s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 79i,5n,93p,1006b,420s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
 Output written on Fuyang_CV.pdf (1 page).

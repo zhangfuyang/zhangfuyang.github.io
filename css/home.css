@@ -36,6 +36,16 @@ body {
 
 .portrait {
   border: 3px solid #fff;
+  width: 100%;
+  aspect-ratio: 322 / 350;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.portrait-credit {
+  margin-top: 0.3rem;
+  font-size: 12px;
+  color: #8a97a3;
 }
 
 /* --- Main content --- */
