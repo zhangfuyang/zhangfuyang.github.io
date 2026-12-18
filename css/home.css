@@ -36,6 +36,8 @@ body {
 
 .portrait {
   border: 3px solid #fff;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
   width: 100%;
   aspect-ratio: 322 / 350;
   object-fit: cover;
@@ -43,9 +45,26 @@ body {
 }
 
 .portrait-credit {
-  margin-top: 0.3rem;
+  margin-top: 0.4rem;
   font-size: 12px;
   color: #8a97a3;
+}
+
+.portrait-credit a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+@media (max-width: 575.98px) {
+  .site-header {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .site-header figure {
+    max-width: 220px;
+    margin-bottom: 1.25rem !important;
+  }
 }
 
 /* --- Main content --- */
@@ -106,20 +125,47 @@ body {
 
 .project-thumb {
   width: 100%;
-  margin-right: -20px;
-  margin-top: 5px;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background-color: #fff;
+  border: 1px solid #e6e9ec;
+  border-radius: 4px;
+  padding: 4px;
+  margin-top: 4px;
 }
 
-.project-thumb--tight-top {
-  margin-top: -15px;
+.project-thumb--dark {
+  background-color: #000;
+  border-color: #000;
 }
 
 .paper-title {
   font-weight: bold;
+  color: #2c3e50;
+}
+
+.paper-desc {
+  font-style: italic;
 }
 
 .paper-authors {
-  font-style: italic;
+  font-size: 15px;
+}
+
+.paper-authors a {
+  color: inherit;
+}
+
+.paper-authors u {
+  text-decoration: none;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+@media (max-width: 575.98px) {
+  .project-thumb {
+    margin-bottom: 0.75rem;
+  }
 }
 
 .site-footer {
